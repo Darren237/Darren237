@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="310" viewBox="0 0 1440 310" role="img" aria-labelledby="title">
+  <title id="title">Darren Mpacko Ngole · Software Engineering · Systems &amp; Networking</title>
+  <defs>
+    <linearGradient id="night"><stop stop-color="#171936"/><stop offset="1" stop-color="#37316d"/></linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#c7c4ff" opacity=".27"/></pattern>
+  </defs>
+  <rect width="1440" height="310" fill="url(#night)" rx="22"/>
+  <rect x="970" y="18" width="440" height="274" fill="url(#dots)"/>
+  <g fill="none" stroke-width="3">
+    <circle cx="1195" cy="155" r="135" stroke="#a49de5" opacity=".38"/>
+    <circle cx="1195" cy="155" r="112" stroke="#bfb8ff" opacity=".55"/>
+    <path d="M1153 113l-47 42 47 42m83-84 47 42-47 42" stroke="#f3f2ff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M1211 94l-34 122" stroke="#ff997d" stroke-linecap="round" stroke-width="12"/>
+  </g>
+  <circle cx="1330" cy="155" r="8" fill="#ff997d"/>
+  <rect x="72" y="60" width="81" height="7" rx="3" fill="#ff997d"/>
+  <rect x="164" y="60" width="31" height="7" rx="3" fill="#c7c4ff"/>
+  <text x="68" y="161" font-family="Georgia, serif" font-size="74" font-weight="bold" fill="#ffffff">Darren Mpacko Ngole</text>
+  <text x="72" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="37" fill="#d5d2ff">Software Engineering · Systems &amp; Networking</text>
+</svg>
