@@ -2,7 +2,9 @@
 
 I’m a fifth-year **Software Engineering** student at the École Nationale Supérieure Polytechnique de Douala (ENSPD). I build web and mobile apps with React, Node.js and .NET MAUI.
 
-I earned my **Diplôme d’ingénieur de travaux** and **Licence professionnelle** in **Systems and Networking** at IAI Cameroon in Yaoundé in 2024. During my internship at AFEC Cameroun, I implemented two-factor authentication with RADIUS for an IoT project and monitored the system with PRTG.
+I’m a **Computer Engineer specializing in Systems and Networking**. I earned my Higher Technician Diploma (DTS) in 2023, followed by the **Diplôme d’ingénieur de travaux** and **Licence professionnelle** in 2024 at IAI Cameroon in Yaoundé.
+
+During my internship at AFEC Cameroun, I implemented two-factor authentication with RADIUS for an IoT project and monitored the system with PRTG.
 
 **Open to remote junior roles** · Douala, Cameroon · French and English
 
@@ -27,7 +29,9 @@ I built a compiler for a language with French keywords. In Studio, you can click
 
 ## En français
 
-Étudiant en cinquième année du cycle ingénieur, option **Génie Logiciel**, à l’École Nationale Supérieure Polytechnique de Douala (ENSPD), je développe des applications web et mobiles. En 2024, j’ai obtenu un diplôme d’ingénieur de travaux et une licence professionnelle en **Systèmes et Réseaux** à l’IAI Cameroun, à Yaoundé.
+Étudiant en cinquième année du cycle ingénieur, option **Génie Logiciel**, à l’École Nationale Supérieure Polytechnique de Douala (ENSPD), je développe des applications web et mobiles.
+
+Je suis également **ingénieur en travaux informatiques, filière Système et Réseau**. À l’IAI Cameroun de Yaoundé, j’ai obtenu le diplôme de technicien supérieur (DTS) en 2023, puis le diplôme d’ingénieur de travaux et la licence professionnelle en 2024.
 
 Chez AFEC Cameroun, j’ai mis en place une double authentification avec RADIUS et assuré la supervision d’un système IoT avec PRTG. Basé à Douala, je recherche un poste junior à distance en développement logiciel ou en Systèmes et Réseaux.
 
