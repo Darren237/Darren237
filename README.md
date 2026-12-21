@@ -6,7 +6,7 @@ I earned my **Diplôme d’ingénieur de travaux** and **Licence professionnelle
 
 **Open to remote junior roles** · Douala, Cameroon · French and English
 
-## Featured project
+## Featured projects
 
 ### [Recy237 · Waste sorting in Cameroon](https://github.com/Darren237/Recy237-MAUI)
 
@@ -14,10 +14,15 @@ I built Recy237 to help people identify recyclable materials and track their pro
 
 [Explore the mobile app](https://github.com/Darren237/Recy237-MAUI/tree/main/Recy237_Environnement/src/Recy237.Mobile) · [Explore the API](https://github.com/Darren237/Recy237-MAUI/tree/main/Recy237_Environnement/src/Recy237.Api)
 
+### [LGLo Studio · Compiler and interactive IDE](https://github.com/Darren237/LGLo-Studio)
+
+I built a compiler for a language with French keywords. In Studio, you can click a syntax tree node to find its source, inspect the generated C and run a native Windows program. I used Flex, Bison and C for the front end, Python for code generation, and React, TypeScript and Monaco for the editor.
+
+[Explore the compiler](https://github.com/Darren237/LGLo-Studio/blob/main/docs/Architecture.md) · [See the interactive console](https://github.com/Darren237/LGLo-Studio/blob/main/docs/Studio-console.png)
+
 ## Selected work
 
 - **E-commerce · React and Node.js** — I built a bilingual storefront for a Cameroonian business. Customers can save an order before continuing the conversation on WhatsApp. Staff can track orders, invoices and deliveries from an admin dashboard.
-- **LGLo · C, Flex and Bison** — I built a language analyzer that checks programs written with French keywords. It flags undeclared variables, type mismatches and incorrect function calls.
 - **HR management · PHP and MySQL** — During my internship at MUPECI, I developed a web application for managing employee records, announcements and meetings.
 
 ## En français
@@ -25,3 +30,5 @@ I built Recy237 to help people identify recyclable materials and track their pro
 Étudiant en cinquième année du cycle ingénieur, option **Génie Logiciel**, à l’École Nationale Supérieure Polytechnique de Douala (ENSPD), je développe des applications web et mobiles. En 2024, j’ai obtenu un diplôme d’ingénieur de travaux et une licence professionnelle en **Systèmes et Réseaux** à l’IAI Cameroun, à Yaoundé.
 
 Chez AFEC Cameroun, j’ai mis en place une double authentification avec RADIUS et assuré la supervision d’un système IoT avec PRTG. Basé à Douala, je recherche un poste junior à distance en développement logiciel ou en Systèmes et Réseaux.
+
+Avec [LGLo Studio](https://github.com/Darren237/LGLo-Studio/blob/main/README.fr.md), j’ai développé un compilateur et un éditeur pour un langage à mots-clés français. On peut suivre la traduction du programme jusqu’au code C, puis l’exécuter sous Windows.
